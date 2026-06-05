@@ -77,7 +77,7 @@ The system supports human decision-making rather than replacing it.
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Productivity-Assistant.git
+git clone https://github.com/ThokozaniMntambo/AI-Productivity-Assistant.git
 ```
 
 ### Install Dependencies
